@@ -1,0 +1,86 @@
+1.Shaharlar koordinatalari lug'ati mavjud.
+shaharlar = {
+"Moskva": (550, 370),
+"London": (510, 510),
+"Parij": (480, 480),
+}
+Formuladan f oydalanib, ular orasidagi masofalarning lug'atlarini tuzing:
+((x1 - x2) ** 2 + (y1 - y2) ** 2) ** 0,5
+masofalar = {}
+moskva = shaharlar['Moskva']
+london = shaharlar ['London']
+paris = shaharlar['Parij']
+
+
+shaharlar = {
+    "Moskva": (550, 370),
+    "London": (510, 510),
+    "Parij": (480, 480),
+}
+
+masofalar = {}
+
+x1, y1 = shaharlar["Moskva"]
+x2, y2 = shaharlar["London"]
+masofalar["Moskva-London"] = ((x1 - x2) ** 2 + (y1 - y2) ** 2) ** 0.5 
+
+x1, y1 = shaharlar["Moskva"]
+x2, y2 = shaharlar["Parij"]
+masofalar["Moskva-Parij"] = ((x1 - x2) ** 2 + (y1 - y2) ** 2) ** 0.5
+
+x1, y1 = shaharlar["London"]
+x2, y2 = shaharlar["Parij"]
+masofalar["London-Parij"] = ((x1 - x2) ** 2 + (y1 - y2) ** 2) ** 0.5
+
+print(masofalar)
+
+2. Lug'atdagi barcha qiymatlarni yig'ish va arifmetik o'rtachani chiqarish uchun Python dasturini yozing.
+x1,y1=320
+x2,y2=490
+ 
+qiymat=((x1 - x2) ** 2 + (y1 - y2) ** 2) ** 0.5
+print(qiymat)
+
+3.Raqamni (1 dan n gacha) (bu erda n foydalanuvchi kiritgan raqam) (x, x * x) ko'rinishida o'z ichiga olgan lug'at yaratish va chop etish uchun Python skriptini yozing. Lug‘at namunasi (n=5)
+n=int(input("son krintng"))
+
+z={}
+      
+                
+    
+for i in range(1,n+1):
+    z[i]=i**2
+print(z)
+
+4.Ikki roʻyxatni kalit: qiymat lugʻatiga birlashtirish uchun Python dasturini yozing. RO'YXATLAR BIR HADIMDA bo'lishi kerak
+
+kalitlar = ["ism", "yosh", "shahar"]
+qiymatlar = ["Ali", 18, "Toshkent"]
+
+lugat = {}
+
+for kalit, qiymat in zip(kalitlar, qiymatlar):
+    lugat[kalit] = qiymat
+
+print(lugat)
+
+5.Ikki lug'atni uchinchi lug'atga birlashtirish.
+lugat1 = {
+    "a": 1,
+    "b": 2
+}
+
+lugat2 = {
+    "c": 3,
+    "d": 4
+}
+
+lugat3 = {}
+
+for kalit, qiymat in lugat1.items():
+    lugat3[kalit] = qiymat
+
+for kalit, qiymat in lugat2.items():
+    lugat3[kalit] = qiymat
+
+print(lugat3)
